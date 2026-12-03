@@ -4607,6 +4607,234 @@
 		)
 		(uuid "fe2dd1fa-791c-4dbe-9ad2-967dff795252")
 	)
+	(table
+		(column_count 3)
+		(border
+			(external yes)
+			(header yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(separators
+			(rows yes)
+			(cols yes)
+			(stroke
+				(width 0)
+				(type solid)
+			)
+		)
+		(column_widths 22.86 10.16 29.21)
+		(row_heights 2.54 2.54 5.08 6.35)
+		(uuid "f75ed640-b05d-4c91-a53e-ecf7afc8177d")
+		(cells
+			(table_cell "JLCMC Parts"
+				(exclude_from_sim no)
+				(at 114.3 180.34 0)
+				(size 62.23 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 3 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "e5095232-291f-474d-b54e-c46516547be6")
+			)
+			(table_cell "rgb(241, 240, 238)"
+				(exclude_from_sim no)
+				(at 137.16 180.34 0)
+				(size 10.16 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 0 0)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "b81441f1-5348-4b3b-8ea7-96c012b22604")
+			)
+			(table_cell "rgb(241, 240, 238)"
+				(exclude_from_sim no)
+				(at 147.32 180.34 0)
+				(size 29.21 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 0 0)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "dc56ba8a-f3a1-4a91-a9b4-a954fd1508bc")
+			)
+			(table_cell "Part Number"
+				(exclude_from_sim no)
+				(at 114.3 182.88 0)
+				(size 22.86 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "416fae76-466d-457d-8dbf-4e5f0646fcd9")
+			)
+			(table_cell "Quantity"
+				(exclude_from_sim no)
+				(at 137.16 182.88 0)
+				(size 10.16 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "bcbbcd3d-5512-48d1-8447-a9fd8d0e774a")
+			)
+			(table_cell "Description"
+				(exclude_from_sim no)
+				(at 147.32 182.88 0)
+				(size 29.21 2.54)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "2a843d85-c15e-40bc-8251-948b68822af1")
+			)
+			(table_cell "EDLA-S1-M1.6-L5"
+				(exclude_from_sim no)
+				(at 114.3 185.42 0)
+				(size 22.86 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f115105a-8014-41de-8241-132b74124741")
+			)
+			(table_cell "2"
+				(exclude_from_sim no)
+				(at 137.16 185.42 0)
+				(size 10.16 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "6162666f-3f78-4d92-99ed-1b3c1e435ec2")
+			)
+			(table_cell "Screws for attaching oled support 3D print to hat"
+				(exclude_from_sim no)
+				(at 147.32 185.42 0)
+				(size 29.21 5.08)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "117c8173-19bb-46e0-aeea-3a291c7c6fbe")
+			)
+			(table_cell "EDLU-S1-S-M3-L6"
+				(exclude_from_sim no)
+				(at 114.3 190.5 0)
+				(size 22.86 6.35)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "a1581375-9135-4d7e-bdef-21b031c0e495")
+			)
+			(table_cell "3\n"
+				(exclude_from_sim no)
+				(at 137.16 190.5 0)
+				(size 10.16 6.35)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "4182e348-28dc-48de-85ce-09e2c194fe01")
+			)
+			(table_cell "Mounting PCB to case"
+				(exclude_from_sim no)
+				(at 147.32 190.5 0)
+				(size 29.21 6.35)
+				(margins 0.9525 0.9525 0.9525 0.9525)
+				(span 1 1)
+				(fill
+					(type none)
+				)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left top)
+				)
+				(uuid "f303fe74-b974-47ba-8232-26bbf66bc558")
+			)
+		)
+	)
 	(label "RELAY_COM"
 		(at 228.6 107.95 180)
 		(effects
